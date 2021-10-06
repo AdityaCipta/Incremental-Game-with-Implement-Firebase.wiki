@@ -157,11 +157,11 @@ Dengan mendeteksi resource Gold yang dimiliki player, maka Button akan otomatis 
 
 4.1 _ **Class Diagram** _
 
-![](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/blob/d5cbd11ac66fea5b906c2f02a8a3522b647e3125/Diagram/Class%20Diagram.png)
+![](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/blob/3ea9bc018813d1fbcbd7d7a6927c8e0b2b8a0032/Diagram/Class%20Diagram.jpg)
 
 4.2 _ **Activity Diagram** _
 
-![](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/blob/d5cbd11ac66fea5b906c2f02a8a3522b647e3125/Diagram/Activity%20Diagram.png)
+![](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/blob/3ea9bc018813d1fbcbd7d7a6927c8e0b2b8a0032/Diagram/Activity%20Diagram.jpg)
 
 5. **Administrative Data**
   
