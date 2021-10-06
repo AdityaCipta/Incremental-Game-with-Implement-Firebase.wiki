@@ -1,7 +1,7 @@
 # **Technical Design Document**
 # **[Incremental Game]**
 
-**Content version history**
+## **Content version history**
 
 | **Time** | **Ver** | **Author** | **Changes/improvement** |
 | --- | --- | --- | --- |
@@ -10,47 +10,49 @@
 
 **Table of Content**
 
-[Template Version history](about:blank)
+[Template Version history](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#incremental-game)
 
-[Content version history](about:blank)
+[Content version history](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#content-version-history)
 
-[Table of Content](about:blank)
+[Table of Content](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#content-version-history)
 
 [1 Introduction](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#1-introduction)
 
-[2 Technical Overview](about:blank)
+[1.1 Purpose & Objective](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/_edit#11-purpose--objective)
 
-[2.1 Target System Requirements](about:blank)
+[1.2 Project Scope](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#12-project-scope)
 
-[2.2 Tools Used](about:blank)
+[2 Technical Overview](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#2-technical-overview)
 
-[2.3 Engines &amp; Middleware](about:blank)
+[2.1 Target System Requirements](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#21-target-system-requirements)
 
-[2.4 File Format](about:blank)
+[2.2 Tools Used](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#22-tools-used)
 
-[2.5 Technical Code](about:blank)
+[2.3 Engines &amp; Middleware](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#23-engines--middleware)
 
-[3 Technical Feature](about:blank)
+[2.4 File Format](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#24-file-format)
 
-[3.1 Feature A](about:blank)
+[2.5 Technical Code](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#25-technical-code)
 
-[3.2 Feature B](about:blank)
+[3 Technical Feature](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#3-technical-feature)
 
-[4 Technical Design](about:blank)
+[3.1 Tap Area & Tap Text](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/_edit#31-tap-area--tap-text)
 
-[4.1 System Architecture](about:blank)
+[3.2 Upgrade Level & Achievement Pop Up](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#32-upgrade-level--achievement-pop-up)
 
-[4.2 Class Diagram](about:blank)
+[4 Technical Design](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#4-technical-design)
 
-[4.3 Database Diagram](about:blank)
+[4.1 Class Diagram](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#41-class-diagram)
 
-[5 Administrative Data](about:blank)
+[4.2 Activity Diagram](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#42-activity-diagram)
 
-[5.1 Server](about:blank)
+[5 Administrative Data](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#5-administrative-data)
 
-[5.2 Database](about:blank)
+[5.1 Server](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#51-server)
 
-[5.3 Other](about:blank)
+[5.2 Database](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#52-database)
+
+[5.3 Storage](https://github.com/AdityaCipta/Incremental-Game-with-Implement-Firebase/wiki/Home/#53-storage)
 
 [6 Reusable Codes](about:blank)
 
@@ -64,11 +66,11 @@
 
 Incremental Game adalah sebuah game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Di sini kita akan menggunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player.
 
-  ### 1.1 _ **Purpose &amp; Objective** _
+  ### 1.1 **Purpose &amp; Objective**
 
 Incremental Game menargetkan player casual yang dimana tipe pemain yang santai dan hanya memainkannya ketika ada waktu luang, utamanya kepada pemain yang senang dengan game yang dimana harus mengumpulkan, menambahkan dan meningkatkan resource.
 
-  ### 1.2 _ **Project Scope** _
+  ### 1.2 **Project Scope**
 
 Pada game ini diimplementasikan fitur-fitur sebagai berikut :
 
